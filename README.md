@@ -60,7 +60,7 @@ Customizable bio page. One config block, no build step.
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
 ![Lua](https://img.shields.io/badge/Lua-161b22?style=flat-square&logo=lua&logoColor=2C2D72)
 
-![Windows](https://img.shields.io/badge/Windows-161b22?style=flat-square&logo=windows&logoColor=0078D6)
+![Windows](https://img.shields.io/badge/Windows-161b22?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwNzhENiIgZD0iTTAgMy40NDlMOS43NSAyLjF2OS40NTFIMG0xMC45NDktOS42MDJMMjQgMHYxMS40SDEwLjk0OU0wIDEyLjZoOS43NXY5LjQ1MUwwIDIwLjY5OU0xMC45NDkgMTIuNkgyNFYyNGwtMTIuOS0xLjgwMSIvPjwvc3ZnPg%3D%3D)
 ![macOS](https://img.shields.io/badge/macOS-161b22?style=flat-square&logo=apple&logoColor=C9D1D9)
 ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=C9D1D9)
 ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933)
