@@ -28,7 +28,7 @@ Windows internals · ImGui · Node · React · Lua/NUI · Git
 
 ## Elsewhere
 
-- GitHub: [@wnuczeq](https://github.com/wnuczeq)
+- GitHub: [@ypxv](https://github.com/ypxv)
 
 ---
 
