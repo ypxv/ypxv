@@ -53,11 +53,14 @@ Customizable bio page. One config block, no build step.
 
 <div align="center">
 
+![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=00599C)
-![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=ffffff)
 ![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=F89820)
+![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=ffffff)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=1572B6)
 ![Lua](https://img.shields.io/badge/Lua-161b22?style=flat-square&logo=lua&logoColor=2C2D72)
