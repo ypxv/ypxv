@@ -28,6 +28,27 @@ Small binaries, clean surfaces, no unnecessary layers. If it ships, it builds fr
 
 ---
 
+### selected work
+
+**[Handy++](https://github.com/ypxv/Handyplusplus)** &nbsp; `Rust`
+Offline speech to text for the desktop, with a frosted glass settings surface. Everything runs local, nothing leaves the machine.
+
+**[VoidCLI](https://github.com/ypxv/VoidCLI)** &nbsp; `JavaScript`
+Autonomous terminal coding agent with zero API keys. Finds free inference, falls back to Ollama, edits files and runs tests.
+
+**[The AI Pack](https://github.com/ypxv/theaipack)** &nbsp; `JavaScript`
+Twenty-two drop-in skills for Codex and Claude Code, covering writing, testing, interface work and data checks.
+
+**[WacNotes](https://github.com/ypxv/WacNotes)** &nbsp; `JavaScript`
+Apple Notes style notebook in plain HTML, CSS and JavaScript, stored locally.
+
+**[tuffbio](https://github.com/ypxv/tuffbio)** &nbsp; `CSS`
+Customizable bio page. One config block, no build step.
+
+<br />
+
+---
+
 ### stack
 
 <div align="center">
