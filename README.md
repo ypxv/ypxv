@@ -58,6 +58,8 @@ Customizable bio page. One config block, no build step.
 ![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=dotnet&logoColor=512BD4)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
+![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=1572B6)
 ![Lua](https://img.shields.io/badge/Lua-161b22?style=flat-square&logo=lua&logoColor=2C2D72)
 
 ![Windows](https://img.shields.io/badge/Windows-161b22?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwNzhENiIgZD0iTTAgMy40NDlMOS43NSAyLjF2OS40NTFIMG0xMC45NDktOS42MDJMMjQgMHYxMS40SDEwLjk0OU0wIDEyLjZoOS43NXY5LjQ1MUwwIDIwLjY5OU0xMC45NDkgMTIuNkgyNFYyNGwtMTIuOS0xLjgwMSIvPjwvc3ZnPg%3D%3D)
