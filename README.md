@@ -61,6 +61,7 @@ Customizable bio page. One config block, no build step.
 ![Lua](https://img.shields.io/badge/Lua-161b22?style=flat-square&logo=lua&logoColor=2C2D72)
 
 ![Windows](https://img.shields.io/badge/Windows-161b22?style=flat-square&logo=windows&logoColor=0078D6)
+![macOS](https://img.shields.io/badge/macOS-161b22?style=flat-square&logo=apple&logoColor=C9D1D9)
 ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=C9D1D9)
 ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933)
 ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
